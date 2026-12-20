@@ -2,7 +2,7 @@
 
 Data analyst. I take messy data, clean it, and hand back one dashboard or one model that answers a question clearly.
 
-[Portfolio](https://ahmed-ibrahim-portfolio-livid.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ahmed-ibrahim-999476413) · [Email](mailto:a.7.med.ibrahim129@gmail.com) · [WhatsApp](https://wa.me/201027913224)
+[Portfolio](https://ahmed-ibrahim-portfolio-livid.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ahmed-ibrahim-999476413) · [Email](mailto:a.7.med.ibrahim129@gmail.com) · [WhatsApp @A_7medibrahim1](https://wa.me/A_7medibrahim1)
 
 ## What I do
 
