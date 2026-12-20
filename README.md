@@ -18,11 +18,11 @@ Five dashboards, each in its own folder with the data, a PDF export of the repor
 
 | Dashboard | What it answers | Tool |
 | --- | --- | --- |
-| Sales overview | Sales by year, category, product and region across four years, 170.97M in total | Power BI |
-| Retail sales and products | Which store, region, category and product carry the revenue | Power BI |
-| HR analytics | Performance and salary by department, gender, age and experience | Power BI |
-| HR dashboard | Headcount, turnover, salary and performance on one page | Excel |
-| E-commerce sales | Sales, cost and profit on 51,287 orders | Excel |
+| [Sales overview](https://github.com/ahmed-ibrahim-data/data-analysis-dashboards/tree/main/sales-dashboard-powerbi) | Sales by year, category, product and region across four years, 170.97M in total | Power BI |
+| [Retail sales and products](https://github.com/ahmed-ibrahim-data/data-analysis-dashboards/tree/main/retail-sales-products-powerbi) | Which store, region, category and product carry the revenue | Power BI |
+| [HR analytics](https://github.com/ahmed-ibrahim-data/data-analysis-dashboards/tree/main/hr-dashboard-powerbi) | Performance and salary by department, gender, age and experience | Power BI |
+| [HR dashboard](https://github.com/ahmed-ibrahim-data/data-analysis-dashboards/tree/main/hr-dashboard-excel) | Headcount, turnover, salary and performance on one page | Excel |
+| [E-commerce sales](https://github.com/ahmed-ibrahim-data/data-analysis-dashboards/tree/main/ecommerce-dashboard-excel) | Sales, cost and profit on 51,287 orders | Excel |
 
 ### Machine learning, in Python
 
